@@ -1,0 +1,104 @@
+# OpenAI: Mission, Products, Research, and Governance
+
+## 1. Introduction
+
+OpenAI is an AI research and deployment company with a mission to ensure that artificial general intelligence (AGI) benefits all of humanity. AGI refers to highly autonomous systems that outperform humans at most economically valuable work.
+
+Founded in December 2015, OpenAI began as a non-profit organization and later transitioned to a capped-profit structure in 2019 to attract funding while maintaining its commitment to safety and broad benefit.
+
+---
+
+## 2. Founders
+
+OpenAI was founded by several prominent individuals in the technology and AI fields:
+- Elon Musk
+- Sam Altman
+- Ilya Sutskever
+- Greg Brockman
+- John Schulman
+- Wojciech Zaremba
+
+Although Elon Musk later stepped away from the board, he was instrumental in its early development.
+
+---
+
+## 3. Key Products and Technologies
+
+### 3.1 GPT Models
+
+OpenAI's flagship product line is the GPT (Generative Pre-trained Transformer) series:
+- **GPT-2**: Demonstrated coherent long-form text generation.
+- **GPT-3**: Introduced with 175 billion parameters.
+- **GPT-4**: Enhanced reasoning, instruction-following, and vision capabilities.
+
+This chatbot is built using several Python libraries:
+- `langchain`: for chaining together LLM prompts and vector search.
+- `openai`: for using GPT-3.5/4 via OpenAI API.
+- `faiss-cpu`: for creating a fast local vector index to store embeddings.
+- `tiktoken`: for OpenAI-compatible token counting and encoding.
+- `python-dotenv`: for reading API keys from a `.env` file.
+- `langchain_community` and `langchain_openai`: modern replacements for deprecated LangChain imports.
+
+Applications include:
+- Chatbots
+- Content writing
+- Translation
+- Summarization
+- Coding (via Codex)
+
+### 3.2 Codex
+
+Codex is a model fine-tuned from GPT-3, designed to generate code and assist with programming tasks. It powers tools like GitHub Copilot.
+
+### 3.3 DALL·E
+
+DALL·E is an image generation model capable of producing realistic images from textual descriptions. It supports inpainting, outpainting, and image edits based on prompts.
+
+---
+
+## 4. Safety and Alignment
+
+OpenAI prioritizes AI safety through the following strategies:
+
+- **Alignment research**: Ensuring that AI systems follow human intent.
+- **Red teaming**: Evaluating models for misuse, bias, and risks.
+- **Usage guidelines**: Monitoring and restricting use of powerful models.
+- **Gradual release**: OpenAI releases models in stages to evaluate real-world effects.
+
+One significant innovation is **Reinforcement Learning from Human Feedback (RLHF)**, which improves model behavior by training it on preferred human responses.
+
+---
+
+## 5. Partnership with Microsoft
+
+In 2019, OpenAI entered into a $1 billion partnership with Microsoft. Microsoft gained exclusive rights to integrate OpenAI's models into its products and infrastructure, such as:
+- Azure OpenAI Service
+- Copilot in Microsoft 365
+- GitHub Copilot
+
+This partnership supports OpenAI's compute needs while allowing commercialization through APIs.
+
+---
+
+## 6. OpenAI’s Capped-Profit Model
+
+To raise capital while avoiding unlimited profit motives, OpenAI LP introduced a capped-profit structure:
+- Investors can earn returns up to 100x their investment
+- Excess value is retained by the OpenAI non-profit entity
+- This ensures alignment with safety and broad benefit
+
+---
+
+## 7. Governance and Policy
+
+OpenAI is governed by a board of directors that includes researchers, policy experts, and tech executives. Its charter includes commitments to:
+- Cooperate with other AGI developers
+- Avoid enabling harmful use
+- Share safety research
+- Ensure AGI benefits all of humanity
+
+---
+
+## 8. Conclusion
+
+OpenAI is at the forefront of modern AI development, contributing breakthroughs in natural language processing, image generation, and human-AI interaction. Its hybrid approach — balancing research, deployment, and ethics — makes it one of the most watched organizations in the global AI ecosystem.
